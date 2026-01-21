@@ -1,6 +1,6 @@
-Name: 
-Matric Number: 
+Name: Nwegbu Solumtochukwu
+Matric Number: 22CH032035
 Machine Learning Algorithm Used: Linear Regression
 Model Persistence Method: Pickle
 Live URL: 
-GitHub Repository: 
+GitHub Repository: https://github.com/solumtochukwunwegbu/HousePrice_Project_NwegbuSolumtochukwu_22CH032035
